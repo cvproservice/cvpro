@@ -2,3 +2,4 @@ body>nav{display:none!important}
 .sbar{position:sticky;top:0;z-index:9999;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 5%;background:linear-gradient(170deg,#0b1e52,#071236);border-bottom:2px solid #c9a84c;font-family:Cairo,Tahoma,sans-serif}
 .sbar a{color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;padding:4px 8px}.sbar .sb{color:#e8c97a;font-size:1.05rem}.sbar div{display:flex;flex-wrap:wrap}.sbar a:hover{color:#e8c97a}
 .sbar~.topbar{display:none!important}
+.sbar .sb{display:flex;align-items:center;gap:8px}.sbar .sb img{width:36px;height:36px}
